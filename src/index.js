@@ -18,7 +18,7 @@ function Intro() {
     <div>
       <h1>Ernest</h1>
       <p>
-        Front-end developer. I enjoy building resposive websites, apps and old
+        Front-end developer. I enjoy building responsive websites, apps and old
         school RPGs. When not coding games, I enjoy playing them and watching
         sports.
       </p>
